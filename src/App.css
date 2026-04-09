@@ -1,0 +1,137 @@
+*,
+::after,
+::before {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+body {
+	background-color: #0c1f20;
+}
+ul {
+	display: flex;
+	gap: 5rem;
+	list-style: none;
+	padding: 1rem;
+	text-align: center;
+}
+a {
+	color: white;
+	text-decoration: none;
+}
+li {
+	font-size: x-large;
+}
+header {
+	position: sticky;
+	top: 0;
+	z-index: 1000;
+}
+
+nav {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	height: 65px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+	background: linear-gradient(90deg, #222121, #0f3d3e);
+}
+.games {
+	padding: 2rem 0;
+	display: flex;
+	align-items: center;
+	justify-content: space-evenly;
+}
+.game-1:hover {
+	box-shadow: 0 2px 8px rgba(255, 255, 255, 0.3);
+	border-radius: 32px;
+}
+.game-2:hover {
+	box-shadow: 0 2px 8px rgba(255, 255, 255, 0.3);
+	border-radius: 32px;
+}
+.game-3:hover {
+	box-shadow: 0 2px 8px rgba(255, 255, 255, 0.3);
+	border-radius: 32px;
+}
+.game-1 {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	background-image: url("../src/assets/Resident\ Evil\ HD\ Remaster.jpg");
+	background-size: 100% 100%;
+	height: 300px;
+	width: 300px;
+	transition: all 0.3s ease-in-out;
+}
+.game-2 {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	background-image: url("../src/assets/biohazard-2-remake_tqvd.1200.webp");
+	background-size: 100% 100%;
+	height: 300px;
+	width: 300px;
+	transition: all 0.3s ease-in-out;
+}
+.game-3 {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	background-image: url("../src/assets/RE4_KeyArt_Finall-1024x576.webp");
+	background-size: 100% 100%;
+	height: 300px;
+	width: 300px;
+	transition: all 0.3s ease-in-out;
+}
+.btn {
+	padding: 0.7rem;
+	border-radius: 32px;
+	border: none;
+	background-color: darkslategray;
+	opacity: 0;
+	transform: translateY(100px);
+	transition: all 0.3s ease;
+
+	pointer-events: none;
+}
+.game-1:hover .btn {
+	opacity: 1;
+	transform: translateY(0);
+	pointer-events: auto;
+}
+.game-2:hover .btn {
+	opacity: 1;
+	transform: translateY(0);
+	pointer-events: auto;
+}
+.game-3:hover .btn {
+	opacity: 1;
+	transform: translateY(0);
+	pointer-events: auto;
+}
+button{
+	cursor: pointer;
+}
+.about {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 1rem;
+	text-align: center;
+	background-image: url("https://game.capcom.com/residentevil/pc/img/top/bg_about-history.png");
+	background-size: 100% 100%;
+	height: 500px;
+	width: 100%;
+}
+.company{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 4rem;
+	padding: 1.5rem;
+}
